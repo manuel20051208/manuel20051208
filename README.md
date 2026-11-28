@@ -20,7 +20,7 @@ The admin issues monthly fees, residents pay online and book common areas, and g
 - **JWT** with rotating refresh tokens and role-based access on every endpoint.
 - **In production:** Docker on AWS EC2 behind Nginx + HTTPS, PostgreSQL on Neon, CI/CD with automatic rollback.
 
-[Live demo](https://my-project-sable-nine.vercel.app) · [Backend](https://github.com/manuel20051208/HorizontalSoftware-Back-End) · [Frontend](https://github.com/manuel20051208/HorizontalSoftware-Front-End)
+[Live demo](https://my-project-sable-nine.vercel.app) · [Backend](https://github.com/manuel20051208/Habita-Back-End) · [Frontend](https://github.com/manuel20051208/Habita-Front-End)
 
 ### Biz Admin: multi-vendor e-commerce
 
