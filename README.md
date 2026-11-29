@@ -1,4 +1,4 @@
-<img src="docs/readme/banner.svg" width="100%" alt="Manuel Ramos. Java backend developer in Barranquilla, Colombia. I build tested APIs and take them all the way to production. Open to work." />
+<img src="docs/readme/terminal.svg" width="100%" alt="Terminal: manuel@barranquilla runs java -jar manuel-ramos.jar and boots like a Spring Boot app. Manuel Ramos, Java Backend Developer, Barranquilla, Colombia. Open to work. Startup log: Java 25, Flyway validated 10 migrations, stack Spring Boot 4, PostgreSQL 16, Docker, AWS EC2, Next.js. Mapped GET /projects/habita (residential complex management) and GET /projects/biz-admin (multi-vendor e-commerce). CI/CD: push, tests, Docker image, GHCR, EC2. Tomcat started on port 8080. Started ManuelRamos in 2.41 seconds." />
 
 <br>
 
