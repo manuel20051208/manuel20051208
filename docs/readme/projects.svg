@@ -1,47 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Project 01, residential: Habita. Fees, bookings and gate access. Wompi payments verified by signed webhook. Live. Project 02, e-commerce: Biz Admin. Multi-vendor store and dashboard. Coupons and second-hand market, PDF and Excel reports. Live. Both in production: Spring Boot API on AWS EC2, Next.js frontend on Vercel.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Terminal: ls -l ~/projects. habita: residential complex management, Spring Boot, Wompi, AWS EC2, live. biz-admin: multi-vendor e-commerce, Spring Boot, Caffeine, GHCR, live. claude-skills: dev tools for my workflow, Python, draw.io, SVG. Highlights: Habita approves a Wompi payment only after a signed webhook plus a direct status check; JWT with rotating refresh tokens and role-based access on every endpoint; Docker on AWS EC2 behind Nginx and HTTPS with CI/CD and automatic rollback. Biz Admin locks coupons and second-hand stock per row with SELECT FOR UPDATE; dashboard on materialized views with hot reads cached in Caffeine; sales reports exported to PDF and Excel.">
   <style>
-    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
-    .k { font-size: 12px; letter-spacing: 3px; }
-    .h { font-size: 30px; font-weight: 800; letter-spacing: -.5px; }
-    .p { font-size: 16px; }
-    .code { font-size: 15px; letter-spacing: 2px; }
+    .m { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; font-size: 15px; }
+    .title { font-size: 13px; fill: #8a8a8f; }
+    .user { fill: #4ade80; font-weight: 700; }
+    .path { fill: #60a5fa; font-weight: 700; }
+    .w { fill: #f4f4f5; }
+    .g { fill: #71717a; }
+    .dir { fill: #60a5fa; font-weight: 700; }
+    .y { fill: #facc15; }
+    .live { fill: #4ade80; font-weight: 700; }
+    .tool { fill: #e879f9; font-weight: 700; }
+    .cursor { fill: #f4f4f5; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: .15; } }
   </style>
-  <defs>
-    <mask id="ticket">
-      <rect width="560" height="200" rx="16" fill="#fff"/>
-      <circle cx="0" cy="100" r="16" fill="#000"/>
-      <circle cx="560" cy="100" r="16" fill="#000"/>
-    </mask>
-  </defs>
 
-  <!-- Habita -->
-  <g transform="translate(20 10)">
-    <rect width="560" height="200" fill="#0d0d0f" mask="url(#ticket)"/>
-    <rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="none" stroke="#2a2a2e" mask="url(#ticket)"/>
-    <line x1="400" y1="20" x2="400" y2="180" stroke="#3a3a40" stroke-dasharray="4 6"/>
-    <text x="32" y="46" class="mono k" fill="#71717a">01  /  RESIDENTIAL</text>
-    <text x="32" y="86" class="sans h" fill="#fafafa">Habita</text>
-    <text x="32" y="122" class="sans p" fill="#a1a1aa">Fees, bookings and gate access.</text>
-    <text x="32" y="148" class="sans p" fill="#d4d4d8">Wompi payments verified by</text>
-    <text x="32" y="172" class="sans p" fill="#fafafa" font-weight="700">signed webhook.</text>
-    <text x="480" y="92" text-anchor="middle" class="mono code" fill="#fafafa">LIVE</text>
-    <text x="480" y="120" text-anchor="middle" class="mono" font-size="12" fill="#71717a">aws ec2</text>
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="14" fill="#0c0c0e" stroke="#2a2a2e"/>
+  <path d="M0.5 40 V14.5 A14 14 0 0 1 14.5 0.5 H1185.5 A14 14 0 0 1 1199.5 14.5 V40 Z" fill="#161619"/>
+  <line x1="0" y1="40.5" x2="1200" y2="40.5" stroke="#2a2a2e"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text x="600" y="25" text-anchor="middle" class="m title">manuel@ramos: ~/projects — zsh</text>
+
+  <g class="m">
+    <text x="36" y="80"><tspan class="user">manuel@ramos</tspan><tspan class="w">:</tspan><tspan class="path">~</tspan><tspan class="w">$ ls -l ~/projects</tspan></text>
+    <text x="36" y="110" class="g">total 3</text>
+
+    <text x="36" y="138" class="g">drwxr-xr-x</text><text x="150" y="138" class="dir">habita/</text>
+    <text x="320" y="138" class="w">Residential complex management</text>
+    <text x="640" y="138" class="g">Spring Boot · Wompi · AWS EC2</text>
+    <text x="1060" y="138" class="live">[ LIVE ]</text>
+
+    <text x="36" y="164" class="g">drwxr-xr-x</text><text x="150" y="164" class="dir">biz-admin/</text>
+    <text x="320" y="164" class="w">Multi-vendor e-commerce</text>
+    <text x="640" y="164" class="g">Spring Boot · Caffeine · GHCR</text>
+    <text x="1060" y="164" class="live">[ LIVE ]</text>
+
+    <text x="36" y="190" class="g">drwxr-xr-x</text><text x="150" y="190" class="dir">claude-skills/</text>
+    <text x="320" y="190" class="w">Dev tools for my own workflow</text>
+    <text x="640" y="190" class="g">Python · draw.io · SVG</text>
+    <text x="1060" y="190" class="tool">[ TOOL ]</text>
+
+    <text x="36" y="236"><tspan class="user">manuel@ramos</tspan><tspan class="w">:</tspan><tspan class="path">~</tspan><tspan class="w">$ cat ~/projects/*/highlights.md</tspan></text>
+
+    <text x="36" y="270" class="dir">habita/</text>
+    <text x="190" y="270"><tspan class="y">▸ </tspan><tspan class="w">Wompi payment approved only after a signed webhook + a direct status check</tspan></text>
+    <text x="190" y="296"><tspan class="y">▸ </tspan><tspan class="w">JWT with rotating refresh tokens, role-based access on every endpoint</tspan></text>
+    <text x="190" y="322"><tspan class="y">▸ </tspan><tspan class="w">Docker on AWS EC2 behind Nginx + HTTPS, CI/CD with automatic rollback</tspan></text>
+
+    <text x="36" y="360" class="dir">biz-admin/</text>
+    <text x="190" y="360"><tspan class="y">▸ </tspan><tspan class="w">Coupons &amp; second-hand stock locked per row (SELECT … FOR UPDATE)</tspan></text>
+    <text x="190" y="386"><tspan class="y">▸ </tspan><tspan class="w">Dashboard on materialized views, hot reads cached with Caffeine</tspan></text>
+    <text x="190" y="412"><tspan class="y">▸ </tspan><tspan class="w">Sales reports exported to PDF and Excel</tspan></text>
+
+    <text x="36" y="466"><tspan class="user">manuel@ramos</tspan><tspan class="w">:</tspan><tspan class="path">~</tspan><tspan class="w">$ </tspan><tspan class="cursor">█</tspan></text>
   </g>
-
-  <!-- Biz Admin -->
-  <g transform="translate(620 10)">
-    <rect width="560" height="200" fill="#fafafa" mask="url(#ticket)"/>
-    <rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="none" stroke="#d4d4d8" mask="url(#ticket)"/>
-    <line x1="400" y1="20" x2="400" y2="180" stroke="#a1a1aa" stroke-dasharray="4 6"/>
-    <text x="32" y="46" class="mono k" fill="#71717a">02  /  E-COMMERCE</text>
-    <text x="32" y="86" class="sans h" fill="#0a0a0b">Biz Admin</text>
-    <text x="32" y="122" class="sans p" fill="#52525b">Multi-vendor store and dashboard.</text>
-    <text x="32" y="148" class="sans p" fill="#27272a">Coupons, second-hand market,</text>
-    <text x="32" y="172" class="sans p" fill="#0a0a0b" font-weight="700">PDF and Excel reports.</text>
-    <text x="480" y="92" text-anchor="middle" class="mono code" fill="#0a0a0b">LIVE</text>
-    <text x="480" y="120" text-anchor="middle" class="mono" font-size="12" fill="#52525b">aws ec2</text>
-  </g>
-
-  <text x="600" y="252" text-anchor="middle" class="sans" font-size="14" fill="#8a8a8f">Both in production: Spring Boot API on AWS EC2, Next.js frontend on Vercel.</text>
 </svg>
