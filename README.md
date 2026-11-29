@@ -5,11 +5,22 @@
 <br>
 
 [![Portfolio](https://img.shields.io/badge/manuel--ramos.vercel.app-fafafa?style=for-the-badge&logo=vercel&logoColor=0a0a0b&labelColor=fafafa&color=fafafa)](https://manuel-ramos.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelramos09544@gmail.com)
 
 </div>
 
 Backend developer focused on **Java and Spring Boot**. I like the whole trip: designing the API, testing it, packaging it in Docker and running it on AWS. **Open to backend roles, remote or hybrid.**
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,maven,docker,aws,githubactions&perline=8" alt="Java, Spring Boot, JPA/Hibernate, PostgreSQL, Maven, Docker, AWS, GitHub Actions" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=nginx,linux,git,nextjs,react,ts,tailwind,vercel&perline=8" alt="Nginx, Linux, Git, Next.js, React, TypeScript, Tailwind CSS, Vercel" />
+
+</div>
 
 ## Projects
 
@@ -68,12 +79,22 @@ Backend developer focused on **Java and Spring Boot**. I like the whole trip: de
 
 `Advanced SQL` · `NoSQL` · `Virtual threads` · `English B1+ → B2`
 
-## Portfolio
+## Contact
 
-<a href="https://manuel-ramos.vercel.app"><img src="docs/readme/portfolio.png" width="100%" alt="Preview of manuel-ramos.vercel.app: hero with my name, a terminal replaying the deploy pipeline, and stats. Click to open." /></a>
-
-<div align="center">
-
-**[manuel-ramos.vercel.app](https://manuel-ramos.vercel.app)** · built with Next.js 16, [source here](https://github.com/manuel20051208/portfolio)
-
-</div>
+<table>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=gmail" width="28" alt="" /></td>
+<td><b>Email</b></td>
+<td><a href="mailto:manuelramos09544@gmail.com">manuelramos09544@gmail.com</a></td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=linkedin" width="28" alt="" /></td>
+<td><b>LinkedIn</b></td>
+<td><a href="https://www.linkedin.com/in/manuel-ramos-26065723b">manuel-ramos-26065723b</a></td>
+</tr>
+<tr>
+<td><img src="https://skillicons.dev/icons?i=vercel" width="28" alt="" /></td>
+<td><b>Website</b></td>
+<td><a href="https://manuel-ramos.vercel.app">manuel-ramos.vercel.app</a></td>
+</tr>
+</table>
