@@ -22,4 +22,11 @@
 
 ### Contact
 
-[manuel-ramos.vercel.app](https://manuel-ramos.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manuel-ramos-26065723b) · [Email](mailto:manuelramos09544@gmail.com) · [WhatsApp](https://wa.me/573023600592)
+<p align="left">
+  <a href="https://manuel-ramos.vercel.app" title="Portfolio"><img src="https://img.icons8.com/fluency/48/internet.png" width="40" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/manuel-ramos-26065723b" title="LinkedIn"><img src="https://img.icons8.com/fluency/48/linkedin.png" width="40" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:manuelramos09544@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/gmail-new.png" width="40" alt="Email"></a>&nbsp;
+  <a href="https://wa.me/573023600592" title="WhatsApp"><img src="https://img.icons8.com/fluency/48/whatsapp.png" width="40" alt="WhatsApp"></a>&nbsp;
+  <a href="https://www.instagram.com/mane_romero08/" title="Instagram"><img src="https://img.icons8.com/fluency/48/instagram-new.png" width="40" alt="Instagram"></a>&nbsp;
+  <a href="https://www.facebook.com/manuel.ramosromero.35" title="Facebook"><img src="https://img.icons8.com/fluency/48/facebook-new.png" width="40" alt="Facebook"></a>
+</p>
