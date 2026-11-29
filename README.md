@@ -2,6 +2,11 @@
 
 <img src="docs/readme/banner.svg" width="100%" alt="Manuel Ramos, Java backend developer in Barranquilla, Colombia, open to work. I build secure, tested Java APIs and take them all the way to production. Stack: Java 25, Spring Boot 4, PostgreSQL 16, Docker, AWS. Terminal: git push origin main, tests 57 passed, image pushed to GHCR, deployed to AWS EC2, health UP." />
 
+<br>
+
+[![Portfolio](https://img.shields.io/badge/manuel--ramos.vercel.app-fafafa?style=for-the-badge&logo=vercel&logoColor=0a0a0b&labelColor=fafafa&color=fafafa)](https://manuel-ramos.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
+
 </div>
 
 Backend developer focused on **Java and Spring Boot**. I like the whole trip: designing the API, testing it, packaging it in Docker and running it on AWS. **Open to backend roles, remote or hybrid.**
@@ -63,10 +68,12 @@ Backend developer focused on **Java and Spring Boot**. I like the whole trip: de
 
 `Advanced SQL` · `NoSQL` · `Virtual threads` · `English B1+ → B2`
 
+## Portfolio
+
+<a href="https://manuel-ramos.vercel.app"><img src="docs/readme/portfolio.png" width="100%" alt="Preview of manuel-ramos.vercel.app: hero with my name, a terminal replaying the deploy pipeline, and stats. Click to open." /></a>
+
 <div align="center">
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
+**[manuel-ramos.vercel.app](https://manuel-ramos.vercel.app)** · built with Next.js 16, [source here](https://github.com/manuel20051208/portfolio)
 
 </div>
