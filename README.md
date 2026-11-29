@@ -5,6 +5,7 @@
 [![Website](https://img.shields.io/badge/manuel--ramos.vercel.app-0c0c0e?style=for-the-badge&logo=vercel&logoColor=white)](https://manuel-ramos.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manuelramos09544@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573023600592)
 
 </div>
 
@@ -50,6 +51,7 @@
 
 ```yaml
 email:    manuelramos09544@gmail.com
+whatsapp: +57 302 360 0592
 linkedin: linkedin.com/in/manuel-ramos-26065723b
 website:  manuel-ramos.vercel.app
 status:   open to work  # remote / hybrid
