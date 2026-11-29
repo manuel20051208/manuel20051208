@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Project 01, residential: Habita. Fees, bookings and gate access. Wompi payments verified by signed webhook. Live. Project 02, e-commerce: Biz Admin. Multi-vendor store and dashboard. Coupons and second-hand market, PDF and Excel reports. Live. Both in production: Spring Boot API on AWS EC2, Next.js frontend on Vercel.">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .k { font-size: 12px; letter-spacing: 3px; }
+    .h { font-size: 30px; font-weight: 800; letter-spacing: -.5px; }
+    .p { font-size: 16px; }
+    .code { font-size: 15px; letter-spacing: 2px; }
+  </style>
+  <defs>
+    <mask id="ticket">
+      <rect width="560" height="200" rx="16" fill="#fff"/>
+      <circle cx="0" cy="100" r="16" fill="#000"/>
+      <circle cx="560" cy="100" r="16" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- Habita -->
+  <g transform="translate(20 10)">
+    <rect width="560" height="200" fill="#0d0d0f" mask="url(#ticket)"/>
+    <rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="none" stroke="#2a2a2e" mask="url(#ticket)"/>
+    <line x1="400" y1="20" x2="400" y2="180" stroke="#3a3a40" stroke-dasharray="4 6"/>
+    <text x="32" y="46" class="mono k" fill="#71717a">01  /  RESIDENTIAL</text>
+    <text x="32" y="86" class="sans h" fill="#fafafa">Habita</text>
+    <text x="32" y="122" class="sans p" fill="#a1a1aa">Fees, bookings and gate access.</text>
+    <text x="32" y="148" class="sans p" fill="#d4d4d8">Wompi payments verified by</text>
+    <text x="32" y="172" class="sans p" fill="#fafafa" font-weight="700">signed webhook.</text>
+    <text x="480" y="92" text-anchor="middle" class="mono code" fill="#fafafa">LIVE</text>
+    <text x="480" y="120" text-anchor="middle" class="mono" font-size="12" fill="#71717a">aws ec2</text>
+  </g>
+
+  <!-- Biz Admin -->
+  <g transform="translate(620 10)">
+    <rect width="560" height="200" fill="#fafafa" mask="url(#ticket)"/>
+    <rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="none" stroke="#d4d4d8" mask="url(#ticket)"/>
+    <line x1="400" y1="20" x2="400" y2="180" stroke="#a1a1aa" stroke-dasharray="4 6"/>
+    <text x="32" y="46" class="mono k" fill="#71717a">02  /  E-COMMERCE</text>
+    <text x="32" y="86" class="sans h" fill="#0a0a0b">Biz Admin</text>
+    <text x="32" y="122" class="sans p" fill="#52525b">Multi-vendor store and dashboard.</text>
+    <text x="32" y="148" class="sans p" fill="#27272a">Coupons, second-hand market,</text>
+    <text x="32" y="172" class="sans p" fill="#0a0a0b" font-weight="700">PDF and Excel reports.</text>
+    <text x="480" y="92" text-anchor="middle" class="mono code" fill="#0a0a0b">LIVE</text>
+    <text x="480" y="120" text-anchor="middle" class="mono" font-size="12" fill="#52525b">aws ec2</text>
+  </g>
+
+  <text x="600" y="252" text-anchor="middle" class="sans" font-size="14" fill="#8a8a8f">Both in production: Spring Boot API on AWS EC2, Next.js frontend on Vercel.</text>
+</svg>

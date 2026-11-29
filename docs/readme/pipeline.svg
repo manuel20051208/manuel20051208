@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="How I ship: git push to main on my machine, GitHub Actions runs the tests against Postgres 16, GHCR stores the Docker image tagged latest and sha, the deploy step connects by SSH and runs docker compose pull and up, and the Spring Boot API runs on AWS EC2 behind nginx with HTTPS. If a test fails, nothing ships.">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .node { fill: #111113; stroke: #2e2e33; }
+    .node-hi { fill: #fafafa; }
+    .k { font-size: 12px; fill: #71717a; letter-spacing: 2px; }
+    .t { font-size: 22px; font-weight: 700; fill: #fafafa; }
+    .t-dark { font-size: 22px; font-weight: 700; fill: #0a0a0b; }
+    .s { font-size: 13px; fill: #a1a1aa; }
+    .s-dark { font-size: 13px; fill: #3f3f46; }
+    .lbl { font-size: 12px; fill: #d4d4d8; }
+    .flow { stroke: #fafafa; stroke-width: 2; stroke-dasharray: 6 8; animation: run 1.2s linear infinite; }
+    @keyframes run { to { stroke-dashoffset: -28; } }
+    .foot { font-size: 14px; fill: #8a8a8f; }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#fafafa"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="#0a0a0b" stroke="#26262a"/>
+
+  <g transform="translate(30 50)">
+    <rect class="node" width="190" height="120" rx="12"/>
+    <text x="20" y="34" class="mono k">LOCAL</text>
+    <text x="20" y="70" class="sans t">git push</text>
+    <text x="20" y="96" class="mono s">branch main</text>
+  </g>
+  <g transform="translate(280 50)">
+    <rect class="node" width="190" height="120" rx="12"/>
+    <text x="20" y="34" class="mono k">GH ACTIONS</text>
+    <text x="20" y="70" class="sans t">Tests</text>
+    <text x="20" y="96" class="mono s">vs Postgres 16</text>
+  </g>
+  <g transform="translate(530 50)">
+    <rect class="node" width="190" height="120" rx="12"/>
+    <text x="20" y="34" class="mono k">GHCR</text>
+    <text x="20" y="70" class="sans t">Image</text>
+    <text x="20" y="96" class="mono s">:latest  :sha</text>
+  </g>
+  <g transform="translate(780 50)">
+    <rect class="node" width="190" height="120" rx="12"/>
+    <text x="20" y="34" class="mono k">DEPLOY</text>
+    <text x="20" y="70" class="sans t">SSH</text>
+    <text x="20" y="96" class="mono s">compose pull/up</text>
+  </g>
+  <g transform="translate(1030 50)">
+    <rect class="node-hi" width="140" height="120" rx="12"/>
+    <text x="18" y="34" class="mono k" style="fill:#52525b">AWS EC2</text>
+    <text x="18" y="70" class="sans t-dark">API</text>
+    <text x="18" y="96" class="mono s-dark">nginx HTTPS</text>
+  </g>
+
+  <text x="250" y="96" text-anchor="middle" class="mono lbl">ci</text>
+  <line class="flow" x1="226" y1="110" x2="272" y2="110" marker-end="url(#head)"/>
+  <text x="500" y="96" text-anchor="middle" class="mono lbl">pass</text>
+  <line class="flow" x1="476" y1="110" x2="522" y2="110" marker-end="url(#head)"/>
+  <text x="750" y="96" text-anchor="middle" class="mono lbl">pull</text>
+  <line class="flow" x1="726" y1="110" x2="772" y2="110" marker-end="url(#head)"/>
+  <text x="1000" y="96" text-anchor="middle" class="mono lbl">up</text>
+  <line class="flow" x1="976" y1="110" x2="1022" y2="110" marker-end="url(#head)"/>
+
+  <text x="600" y="215" text-anchor="middle" class="sans foot">Every push to main runs this. If a test fails, nothing ships.</text>
+</svg>

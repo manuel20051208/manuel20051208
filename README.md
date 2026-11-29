@@ -1,57 +1,72 @@
 <div align="center">
 
-<img src="header.svg" alt="Manuel Ramos - Java Backend Developer" width="100%" />
+<img src="docs/readme/banner.svg" width="100%" alt="Manuel Ramos, Java backend developer in Barranquilla, Colombia, open to work. I build secure, tested Java APIs and take them all the way to production. Stack: Java 25, Spring Boot 4, PostgreSQL 16, Docker, AWS. Terminal: git push origin main, tests 57 passed, image pushed to GHCR, deployed to AWS EC2, health UP." />
 
 </div>
 
-Backend developer focused on **Java and Spring Boot**. I build secure, tested APIs and take them all the way to production: Docker, CI/CD and AWS.
-
-📍 Barranquilla, Colombia · **Open to backend roles (remote or hybrid)**
-
-**Stack:** Java · Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · Flyway · Docker · AWS EC2 · Nginx · GitHub Actions · Next.js · TypeScript
+Backend developer focused on **Java and Spring Boot**. I like the whole trip: designing the API, testing it, packaging it in Docker and running it on AWS. **Open to backend roles, remote or hybrid.**
 
 ## Projects
 
-### Habita: residential complex management
+<img src="docs/readme/projects.svg" width="100%" alt="Project 01, residential: Habita. Fees, bookings and gate access. Wompi payments verified by signed webhook. Live. Project 02, e-commerce: Biz Admin. Multi-vendor store and dashboard. Coupons and second-hand market, PDF and Excel reports. Live. Both in production: Spring Boot API on AWS EC2, Next.js frontend on Vercel." />
 
-The admin issues monthly fees, residents pay online and book common areas, and guards control who comes in. One system instead of spreadsheets, cash and paper logbooks.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Online payments with **Wompi**: the server sets the amount and only approves after a signed webhook plus a direct status check.
+**Habita** · residential complex management
+
+- The server sets the amount and only approves a **Wompi** payment after a signed webhook plus a direct status check.
 - **JWT** with rotating refresh tokens and role-based access on every endpoint.
-- **In production:** Docker on AWS EC2 behind Nginx + HTTPS, PostgreSQL on Neon, CI/CD with automatic rollback.
+- Docker on AWS EC2 behind Nginx + HTTPS, PostgreSQL on Neon, CI/CD with automatic rollback.
 
 [Live demo](https://my-project-sable-nine.vercel.app) · [Backend](https://github.com/manuel20051208/Habita-Back-End) · [Frontend](https://github.com/manuel20051208/Habita-Front-End)
 
-### Biz Admin: multi-vendor e-commerce
+</td>
+<td width="50%" valign="top">
 
-Seller dashboard and storefront: products, orders, customers, coupons, inventory and a second-hand marketplace.
+**Biz Admin** · multi-vendor e-commerce
 
-- Coupons and second-hand stock locked per row (`SELECT ... FOR UPDATE`) so two buyers can't use the same coupon or take the same item.
-- Dashboard and rankings on PostgreSQL views and materialized views, refreshed on a schedule; hot reads cached with Caffeine.
+- Coupons and second-hand stock locked per row (`SELECT ... FOR UPDATE`) so two buyers can't take the same thing.
+- Dashboard and rankings on PostgreSQL materialized views, hot reads cached with Caffeine.
 - Sales reports exported to **PDF and Excel**.
-- **In production:** every push to `main` runs the tests, builds a Docker image to GHCR and deploys it to AWS EC2.
 
 [Live demo](https://application-biz-admin.vercel.app/login) · [Backend](https://github.com/manuel20051208/Api-Project) · [Frontend](https://github.com/manuel20051208/ApplicationBizAdmin)
 
-### Claude Code skills
-
-Tools I built to speed up my own work: UML diagrams generated from the code, tidy draw.io layouts and README graphics.
-
-[Repository](https://github.com/manuel20051208/claude-code-skills)
+</td>
+</tr>
+</table>
 
 ## How I ship
 
-- **Tests in CI** against a real PostgreSQL before anything is deployed.
-- **Multi-stage Docker builds**: small runtime image, non-root user, health checks, JVM tuned for a 1 GB VM.
-- **Schema as code** with Flyway migrations.
-- **Secrets out of the repo**: environment variables on the server, short-lived tokens in CI.
+<img src="docs/readme/pipeline.svg" width="100%" alt="How I ship: git push to main on my machine, GitHub Actions runs the tests against Postgres 16, GHCR stores the Docker image tagged latest and sha, the deploy step connects by SSH and runs docker compose pull and up, and the Spring Boot API runs on AWS EC2 behind nginx with HTTPS. If a test fails, nothing ships." />
+
+<details>
+<summary><b>What's inside the pipeline</b></summary>
+
+<br>
+
+| Step | What it does |
+| :-- | :-- |
+| Tests | JUnit + Spring Boot tests against a real PostgreSQL 16 service container |
+| Image | Multi-stage Docker build: JRE-only runtime, non-root user, health check, JVM tuned for a 1 GB VM |
+| Schema | Flyway migrations shipped inside the jar, applied on startup |
+| Secrets | Environment variables on the server, short-lived token in CI. Nothing in the repo |
+
+</details>
+
+## Also built
+
+**[claude-code-skills](https://github.com/manuel20051208/claude-code-skills)**: tools I made for my own workflow. UML diagrams generated from the code, tidy draw.io layouts and the monochrome graphics on this page.
 
 ## Currently learning
 
-Advanced SQL · NoSQL · Virtual threads · English (B1+ → B2)
+`Advanced SQL` · `NoSQL` · `Virtual threads` · `English B1+ → B2`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-ramos-26065723b)
 
 </div>
