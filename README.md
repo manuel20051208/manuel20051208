@@ -8,15 +8,26 @@
 
 <br>
 
+### Portfolio
+
+<a href="https://manuel-ramos.vercel.app"><img src="docs/readme/portfolio.svg" width="100%" alt="Portfolio: manuel-ramos.vercel.app. Projects, stack and contact in one page. Next.js 16, React 19, TypeScript."></a>
+
+<br>
+
 ### Projects
 
-**Habita** · residential complex management
-<br><sub>Wompi payments verified by signed webhook · JWT · Docker on AWS EC2</sub>
-<br>[Demo](https://my-project-sable-nine.vercel.app) · [Backend](https://github.com/manuel20051208/Habita-Back-End) · [Frontend](https://github.com/manuel20051208/Habita-Front-End)
-
-**Biz Admin** · multi-vendor e-commerce
-<br><sub>Row-level locks · materialized-view dashboard · PDF and Excel reports</sub>
-<br>[Demo](https://application-biz-admin.vercel.app/login) · [Backend](https://github.com/manuel20051208/Api-Project) · [Frontend](https://github.com/manuel20051208/ApplicationBizAdmin)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://my-project-sable-nine.vercel.app"><img src="docs/readme/project-habita.svg" width="100%" alt="01 / Residential. Habita: residential complex management. Wompi payments verified by signed webhook. Monthly fees, bookings and gate access. JWT, Docker on AWS EC2. Spring Boot, PostgreSQL, Next.js."></a>
+      <p align="center"><a href="https://my-project-sable-nine.vercel.app"><img src="docs/readme/btn-demo.svg" width="31%" alt="Demo"></a>&nbsp;<a href="https://github.com/manuel20051208/Habita-Back-End"><img src="docs/readme/btn-backend.svg" width="31%" alt="Backend"></a>&nbsp;<a href="https://github.com/manuel20051208/Habita-Front-End"><img src="docs/readme/btn-frontend.svg" width="31%" alt="Frontend"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://application-biz-admin.vercel.app/login"><img src="docs/readme/project-bizadmin.svg" width="100%" alt="02 / E-commerce. Biz Admin: multi-vendor e-commerce. Row-level locks on every purchase. Materialized-view dashboard. PDF and Excel reports. Spring Boot, PostgreSQL, Next.js."></a>
+      <p align="center"><a href="https://application-biz-admin.vercel.app/login"><img src="docs/readme/btn-demo.svg" width="31%" alt="Demo"></a>&nbsp;<a href="https://github.com/manuel20051208/Api-Project"><img src="docs/readme/btn-backend.svg" width="31%" alt="Backend"></a>&nbsp;<a href="https://github.com/manuel20051208/ApplicationBizAdmin"><img src="docs/readme/btn-frontend.svg" width="31%" alt="Frontend"></a></p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
