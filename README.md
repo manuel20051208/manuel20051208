@@ -2,6 +2,8 @@
 
 <br>
 
+### Skilled at:
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,aws,githubactions,nextjs,ts" alt="Java, Spring Boot, PostgreSQL, Docker, AWS, GitHub Actions, Next.js, TypeScript" />
 </p>
