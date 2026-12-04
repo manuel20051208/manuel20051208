@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.svg">
-  <img src="docs/readme/hero-light.svg" width="100%" alt="Manuel Ramos. Java backend developer in Barranquilla, Colombia. Open to work. Spring Boot APIs for payments, stock and bookings. Tested in CI, deployed to AWS. Every claim below links to the code. 380 tests, 229 endpoints, 24 database migrations across 2 deployed apps.">
+  <img src="docs/readme/hero-light.svg" width="100%" alt="Manuel Ramos. Java backend developer in Barranquilla, Colombia. Open to work. Spring Boot APIs for payments, stock and bookings. Tested in CI, deployed to AWS. Every claim below links to the code. 229 endpoints, 24 database migrations across 2 deployed apps.">
 </picture>
 
 <br>
@@ -33,7 +33,7 @@ Admin, resident and gate-guard portals: monthly fees, online payments, common-ar
 Sellers run their store (products, stock, coupons, second-hand items, services); buyers check out from many vendors in one cart.
 
 [Live demo](https://application-biz-admin.vercel.app/login) · [Backend](https://github.com/manuel20051208/Api-Project) · [Frontend](https://github.com/manuel20051208/ApplicationBizAdmin)
-<br><sub>Spring Boot 4 · PostgreSQL 16 · Flyway · Next.js 16 · CI/CD to AWS EC2 · 74 tests</sub>
+<br><sub>Spring Boot 4 · PostgreSQL 16 · Flyway · Next.js 16 · CI/CD to AWS EC2 · <a href="https://github.com/manuel20051208/Api-Project/actions/runs/47424358193">237 tests passed in CI</a></sub>
 
 | Problem | What I built | Proof |
 | :-- | :-- | :-- |
